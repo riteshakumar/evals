@@ -1,0 +1,12 @@
+[
+  {
+    "category": "example",
+    "question": "What is transfer learning in machine learning?",
+    "retrieved_contexts": [
+      "Transfer learning reuses a model trained on one task as the starting point for a related task.",
+      "It often reduces training time and improves performance when labeled data is limited."
+    ],
+    "answer": "Transfer learning is a method where we start from a model already trained on a related problem and adapt it to a new task, which can improve results with less data.",
+    "expected_response": "Transfer learning means using knowledge from a previously trained model and fine-tuning it for a new but related task."
+  }
+]

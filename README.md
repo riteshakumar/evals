@@ -2,6 +2,11 @@
 
 Lightweight deterministic evals for testing LLM behavior (correctness + safety refusal checks).
 
+This workspace contains two eval tracks:
+
+- `llm_eval.py` + `cases/`: deterministic JSONL checks.
+- `batch/`: RAGAS-based batch evaluation for question/context/answer datasets.
+
 ## Setup
 
 From repo root:

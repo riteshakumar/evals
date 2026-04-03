@@ -1,0 +1,6 @@
+openai
+ragas
+langchain-openai
+sacrebleu
+rouge_score
+rapidfuzz
